@@ -46,23 +46,42 @@
     // Links on the back shouldn't bubble to the flip handler
     badge.querySelectorAll('a').forEach((a) => a.addEventListener('click', (e) => e.stopPropagation()));
 
-    if (REDUCED) return; // static badge, flip still works
+    // Explicit hint: wording depends on input type; hide it once they've used the badge
+    const hint = document.getElementById('lanyardHint');
+    const verb = hint && hint.querySelector('.hint-verb');
+    if (verb && TOUCH) verb.textContent = 'Tap';
+    if (hint && REDUCED) { const d = hint.querySelector('.hint-drag'); if (d) d.remove(); }
+    const showHint = () => hint && !hint.classList.contains('used') && hint.classList.add('show');
+    const retireHint = () => hint && hint.classList.add('used');
+    badge.addEventListener('click', () => { if (!dragMoved) retireHint(); });
+    badge.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') retireHint(); });
 
-    // Physics state (degrees) — seed an initial angle so it swings in on load
-    let angle = -15, vel = 0, target = null, dragging = false;
+    if (REDUCED) { showHint(); return; } // static badge, flip still works
+
+    // Physics state (degrees) — starts tilted so it swings in from the side after dropping
+    let angle = 30, vel = 0, target = null, dragging = false;
     let pointerStartX = 0, startAngle = 0;
 
-    // Draw cord from anchor top to the swing's clip, following rotation
+    // Drop-in state (px): badge waits above, then falls with gravity and bounces on the cord
+    const DROP_DELAY = 650;
+    let dropY = -440, dropV = 0, dropping = true;
+    const dropAt = performance.now() + DROP_DELAY;
+    swing.style.opacity = '0';
+    swing.style.transition = 'opacity 0.25s linear';
+
+    // Cache layout reads; re-measure only on resize
+    let laneW = lanyard.getBoundingClientRect().width;
+    window.addEventListener('resize', () => { laneW = lanyard.getBoundingClientRect().width; });
+
+    // Draw cord from anchor top to the swing's clip, following rotation and drop
     function drawCord() {
       if (!cordPath) return;
-      const lr = lanyard.getBoundingClientRect();
-      const topX = lr.width / 2;           // anchor x within lanyard
+      const topX = laneW / 2;              // anchor x within lanyard
       const topY = 8;                      // anchor y
-      const pivotY = 126;                  // where the swing clip sits
-      // horizontal offset of the clip from the swing rotation
+      const endY = 126 + dropY;            // where the swing clip sits (moves during drop)
+      if (endY <= topY + 4) { cordPath.setAttribute('d', ''); return; } // still above the anchor
       const sway = Math.sin(angle * Math.PI / 180) * 118;
       const endX = topX + sway;
-      const endY = pivotY;
       const ctrlX = topX + sway * 0.4;
       const ctrlY = (topY + endY) / 2;
       cordPath.setAttribute('d', `M${topX} ${topY} Q${ctrlX} ${ctrlY} ${endX} ${endY}`);
@@ -79,7 +98,7 @@
     window.addEventListener('pointermove', (e) => {
       if (!dragging) return;
       const dx = e.clientX - pointerStartX;
-      if (Math.abs(dx) > 4) dragMoved = true;
+      if (Math.abs(dx) > 4) { dragMoved = true; retireHint(); }
       // map horizontal drag to an angle, clamped
       target = Math.max(-42, Math.min(42, startAngle + dx * 0.22));
     });
@@ -90,24 +109,48 @@
       target = null; // release -> spring back toward 0
     });
 
-    // Idle sway seed
     let t0 = performance.now();
 
     function tick(now) {
       const dt = Math.min(2, (now - t0) / 16.67); t0 = now;
-      if (dragging && target !== null) {
-        // ease angle toward dragged target
-        angle += (target - angle) * 0.25 * dt;
-        vel = 0;
-      } else {
-        // spring pendulum back to rest (0), with gravity + damping + faint idle breeze
-        const breeze = Math.sin(now / 1400) * 0.25;
-        const force = (-angle + breeze) * 0.012;
-        vel += force * dt;
-        vel *= Math.pow(0.94, dt);
-        angle += vel * dt * 6;
+
+      // 1) drop-in: hidden until DROP_DELAY, then gravity fall + damped bounces
+      let live = true;
+      if (dropping) {
+        if (now < dropAt) {
+          live = false;
+        } else {
+          if (swing.style.opacity === '0') swing.style.opacity = '1';
+          dropV += 1.6 * dt;
+          dropY += dropV * dt;
+          if (dropY >= 0) {
+            dropY = 0;
+            if (dropV > 2.5) {
+              dropV *= -0.3;   // cord goes taut: bounce back up a little
+              vel -= 0.35;     // and kick the swing
+            } else {
+              dropV = 0; dropping = false;
+              setTimeout(showHint, 350);
+            }
+          }
+        }
       }
-      swing.style.transform = `rotate(${angle.toFixed(3)}deg)`;
+
+      // 2) swing: drag target, or spring pendulum back to rest with a faint idle breeze
+      if (live) {
+        if (dragging && target !== null) {
+          angle += (target - angle) * 0.25 * dt;
+          vel = 0;
+        } else {
+          const breeze = Math.sin(now / 1400) * 0.25;
+          const force = (-angle + breeze) * 0.012;
+          vel += force * dt;
+          vel *= Math.pow(0.94, dt);
+          angle += vel * dt * 6;
+        }
+      }
+
+      swing.style.transform = `translate3d(0, ${dropY.toFixed(1)}px, 0) rotate(${angle.toFixed(3)}deg)`;
       drawCord();
       requestAnimationFrame(tick);
     }

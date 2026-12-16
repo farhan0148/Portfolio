@@ -57,14 +57,14 @@
       <div class="mono-label hero__fade">BFT @ Nanyang Polytechnic / 3.97 GPA</div>
     </div>
 
-    <h1 class="hero__headline" aria-label="Real-world problems, turned into solutions.">
-      <span class="line"><span>Real-world</span></span>
-      <span class="line"><span class="outline">problems,</span></span>
-      <span class="line"><span><span class="accent">→</span> solutions.</span></span>
-    </h1>
 
     <div class="hero__grid">
       <div>
+        <h1 class="hero__headline" aria-label="Real-world problems, turned into solutions.">
+          <span class="line"><span>Real-world</span></span>
+          <span class="line"><span class="outline">problems,</span></span>
+          <span class="line"><span><span class="accent">→</span> solutions.</span></span>
+        </h1>
         <p class="hero__intro hero__fade">
           I'm 19, a Business &amp; Financial Technology student, and I ship things.
           <strong>SQL, Python, JavaScript</strong>, a bit of AI, and whatever the problem needs.
@@ -117,12 +117,23 @@
                 <div class="badge__links">
                   <a href="https://github.com/farhan0148" target="_blank" rel="noopener">GitHub ↗</a>
                   <a href="https://www.linkedin.com/in/muhammad-farhan-b3b649332/" target="_blank" rel="noopener">LinkedIn ↗</a>
-                  <a href="mailto:muhd.farhan01408@gmail.com">Email ↗</a>
+                  <a href="mailto:muhd.farhan01408@gmail.com?subject=Let%27s%20talk">Email ↗</a>
                 </div>
                 <span class="badge__hint">Tap to flip back ↻</span>
               </div>
             </div>
           </div>
+        </div>
+        <!-- Explicit "this is interactive" hint; fades in after the drop, out after first use -->
+        <div class="lanyard__hint" id="lanyardHint" aria-hidden="true">
+          <svg class="lanyard__hint-arrow" viewBox="0 0 80 40" fill="none">
+            <path d="M4 30 C 22 4, 48 4, 70 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M62 10 L71 18 L60 23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <p class="lanyard__hint-text">
+            <span class="hint-drag"><b>Drag me</b> to swing</span>
+            <span><b class="hint-verb">Click</b> to flip for my bio</span>
+          </p>
         </div>
       </div>
     </div>
@@ -588,14 +599,13 @@
         <div class="footer__clock">SGT --:--:--</div>
       </div>
 
-      <a class="footer__email magnetic" href="mailto:muhd.farhan01408@gmail.com" data-email="muhd.farhan01408@gmail.com" data-cursor="view">
-        <span class="copied">Copied</span>
+      <a class="footer__email magnetic" href="mailto:muhd.farhan01408@gmail.com?subject=Let%27s%20talk" data-cursor="view" data-cursor-text="Email me">
         muhd.farhan01408@gmail.com
       </a>
 
       <div class="footer__bottom">
         <div class="footer__socials">
-          <a href="mailto:muhd.farhan01408@gmail.com" class="roll"><span class="roll__inner" data-text="Email">Email</span></a>
+          <a href="mailto:muhd.farhan01408@gmail.com?subject=Let%27s%20talk" class="roll"><span class="roll__inner" data-text="Email">Email</span></a>
           <a href="https://www.linkedin.com/in/muhammad-farhan-b3b649332/" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="LinkedIn">LinkedIn</span></a>
           <a href="https://github.com/farhan0148" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="GitHub">GitHub</span></a>
           <a href="Farhan_Resume.pdf" download class="roll"><span class="roll__inner" data-text="CV">CV</span></a>

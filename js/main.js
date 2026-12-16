@@ -58,8 +58,9 @@ function initCursor() {
   document.querySelectorAll(linkSel).forEach((el) => {
     const type = el.getAttribute('data-cursor');
     el.addEventListener('mouseenter', () => {
-      if (type === 'view') setState('is-view', 'View');
-      else if (type === 'drag') setState('is-drag', 'Drag');
+      const label = el.getAttribute('data-cursor-text');
+      if (type === 'view') setState('is-view', label || 'View');
+      else if (type === 'drag') setState('is-drag', label || 'Drag');
       else setState('is-link', '');
     });
     el.addEventListener('mouseleave', () => setState(null, ''));
@@ -217,22 +218,7 @@ function initFooter() {
     tick();
     setInterval(tick, 1000);
   }
-
-  const email = document.querySelector('.footer__email');
-  if (email) {
-    email.addEventListener('click', (e) => {
-      const addr = email.dataset.email;
-      if (!addr) return;
-      e.preventDefault();
-      navigator.clipboard && navigator.clipboard.writeText(addr).then(() => {
-        const note = email.querySelector('.copied');
-        if (note) {
-          note.classList.add('show');
-          setTimeout(() => note.classList.remove('show'), 1600);
-        }
-      });
-    });
-  }
+  // Footer email is a plain mailto link (opens the visitor's mail app with a subject).
 }
 
 /* ---------- Case-study case-hero image parallax (light, via GSAP) ---------- */
