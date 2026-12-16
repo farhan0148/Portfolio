@@ -2,170 +2,135 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MediaFly | Project Detail</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        .project-hero {
-            background: linear-gradient(180deg, rgba(45, 212, 191, 0.12) 0%, var(--bg) 100%);
-        }
-
-        .stat-item h4 {
-            color: var(--secondary);
-        }
-
-        .feature-card i {
-            color: var(--secondary);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediaFly — Case Study</title>
+  <meta name="description"
+    content="MediaFly: an iOS messaging prototype built to combat teenage isolation, mentored by Apple engineers and pitched at the Marina Bay Sands Apple Store.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
-    <nav class="scrolled">
-        <div class="container nav-content">
-            <a href="index.html" class="logo">FARHAN<span style="color:var(--primary)">.</span></a>
-            <a href="index.html#projects" class="btn btn-outline" style="padding: 0.5rem 1rem;">Back to Projects</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-text"></span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain__panel"></div><div class="curtain__panel"></div><div class="curtain__panel"></div>
+    <div class="curtain__panel"></div><div class="curtain__panel"></div>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">FARHAN<b>.</b></a>
+    <ul class="nav__links">
+      <li><a href="index.html#work" class="roll"><span class="roll__inner" data-text="Work">Work</span></a></li>
+      <li><a href="index.html#contact" class="roll"><span class="roll__inner" data-text="Contact">Contact</span></a></li>
+    </ul>
+    <a href="index.html#work" class="nav__indicator">Work ↗</a>
+  </nav>
+
+  <header class="case-hero wrap">
+    <a href="index.html#work" class="case-nav-back magnetic">← Back to Work</a>
+    <div class="case-hero__meta" style="margin-top:2rem;">
+      <span class="mono-label">iOS Prototype · UX Research</span>
+      <span class="mono-label">Marina Bay Sands · 2022</span>
+    </div>
+    <h1 class="case-hero__title"><span class="line"><span>Media</span></span><span class="line"><span>Fly</span></span></h1>
+    <p class="case-hero__lede">An iOS messaging prototype built to push back against teenage isolation. It involved real user research and fast prototyping, and ended with a public pitch on stage at the Apple Store Marina Bay Sands. This is where it all started for me.</p>
+    <div class="case-hero__media">
+      <img src="static/present.jpeg" alt="MediaFly presentation at the MBS Apple Store">
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="case-stats">
+      <div class="case-stat"><h4>Role</h4><p>Lead Developer</p></div>
+      <div class="case-stat"><h4>Venue</h4><p>MBS Apple Store</p></div>
+      <div class="case-stat"><h4>Team</h4><p>4 Members</p></div>
+      <div class="case-stat"><h4>Tech</h4><p>Swift · Keynote</p></div>
+    </div>
+  </div>
+
+  <section class="case-block wrap">
+    <h2 class="case-block__title">The gallery</h2>
+    <div class="gallery">
+      <figure><img src="static/code.jpeg" alt="Swift Playgrounds code" loading="lazy"></figure>
+      <figure><img src="static/page.jpeg" alt="App screen design" loading="lazy"></figure>
+      <figure><img src="static/group.jpeg" alt="Team at the Apple Store" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Demo</p>
+    <h2 class="case-block__title">Walkthrough</h2>
+    <div class="case-video">
+      <video controls poster="static/video-thumbnail.jpg">
+        <source src="static/video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="case-video__cap">Swift Playgrounds prototyping and user flow</div>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Vision</p>
+    <h2 class="case-block__title">The idea</h2>
+    <p>MediaFly was a response to social isolation among teenagers. The work ran on deep user research and rapid prototyping, and finished with a public presentation at the Apple Store Marina Bay Sands.</p>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Contributions</p>
+    <h2 class="case-block__title">Key contributions</h2>
+    <div class="case-features">
+      <div class="case-feature"><h3><span class="n">01</span> Swift prototyping</h3><p>Built a working prototype in Swift Playgrounds with core messaging features and real-time interaction flows.</p></div>
+      <div class="case-feature"><h3><span class="n">02</span> UI/UX design</h3><p>Created high-fidelity mockups and user-flow diagrams, with research to make sure features matched real peer-connection needs.</p></div>
+      <div class="case-feature"><h3><span class="n">03</span> Public speaking</h3><p>Pitched the vision and social impact at the Apple Store to instructors and the public.</p></div>
+      <div class="case-feature"><h3><span class="n">04</span> Team leadership</h3><p>Led a team of 4, keeping design goals aligned with the limits of a prototype.</p></div>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Reflection</p>
+    <h2 class="case-block__title">What I learned</h2>
+    <ul class="case-reflect">
+      <li><strong>UI drives engagement.</strong> Prototyping a messaging app showed how directly UI/UX decisions shape whether people use it.</li>
+      <li><strong>Research first.</strong> Basic user research helped me prioritise features that support meaningful interaction.</li>
+      <li><strong>Rapid iteration.</strong> Swift Playgrounds built my confidence in prototyping and iterating fast.</li>
+      <li><strong>Communicating ideas.</strong> Presenting in public improved how I explain technical ideas to a mixed audience.</li>
+      <li><strong>Human-centric design.</strong> The project set the direction for everything I've built since.</li>
+    </ul>
+  </section>
+
+  <footer class="footer section" id="contact" data-section>
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <p class="mono-label">Contact</p>
+          <div class="footer__status" style="margin-top:1rem;"><span class="pulse-dot"></span> Available for internships</div>
         </div>
-    </nav>
-
-    <header class="project-hero">
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <span class="section-tag reveal">iOS Development / UX Research</span>
-                <h1 class="reveal" style="font-size: 3.5rem; margin-bottom: 1.5rem;">MediaFly</h1>
-                <p class="reveal">Combating teenage loneliness through an intuitive iOS messaging prototype.</p>
-            </div>
-            <div class="hero-img-placeholder reveal" style="aspect-ratio: 1/1;">
-                <div class="media-placeholder">
-                    <img src="static/present.jpeg" alt="Presentation Image" class="carousel-img">
-                </div>
-            </div>
+        <div class="footer__clock">SGT --:--:--</div>
+      </div>
+      <a class="footer__email magnetic" href="mailto:muhd.farhan01408@gmail.com" data-email="muhd.farhan01408@gmail.com" data-cursor="view">
+        <span class="copied">Copied</span>muhd.farhan01408@gmail.com
+      </a>
+      <div class="footer__bottom">
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/in/muhammad-farhan-b3b649332/" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="LinkedIn">LinkedIn</span></a>
+          <a href="https://github.com/farhan0148" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="GitHub">GitHub</span></a>
+          <a href="Farhan_Resume.pdf" download class="roll"><span class="roll__inner" data-text="CV">CV</span></a>
         </div>
-    </header>
+        <p class="footer__copy">© 2026 Farhan — Case Study · MediaFly</p>
+      </div>
+    </div>
+  </footer>
 
-    <section class="carousel-container reveal">
-        <div class="container">
-            <h2 class="section-title">Project Gallery</h2>
-
-            <div class="carousel-viewport">
-                <div class="carousel-track" id="carouselTrack">
-                    <div class="carousel-card">
-                        <div class="media-placeholder">
-                            <img src="static/code.jpeg" alt="Code Image" class="carousel-img">
-                        </div>
-                    </div>
-                    <div class="carousel-card">
-                        <div class="media-placeholder">
-                            <img src="static/page.jpeg" alt="Page Image" class="carousel-img">
-                        </div>
-                    </div>
-                    <div class="carousel-card">
-                        <img src="static/group.jpeg" alt="Group Image" class="carousel-img">
-                    </div>
-                </div>
-
-                <button class="carousel-btn prev" onclick="scrollCarousel(-1)"><i
-                        data-lucide="chevron-left"></i></button>
-                <button class="carousel-btn next" onclick="scrollCarousel(1)"><i
-                        data-lucide="chevron-right"></i></button>
-            </div>
-        </div>
-    </section>
-    <section class="reveal">
-        <div class="container">
-            <h2 class="section-title">App Interaction Demo</h2>
-            <div class="video-showcase">
-                <video controls poster="static/video-thumbnail.jpg">
-                    <source src="static/video.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-                <div class="video-caption">
-                    <i data-lucide="play-circle" style="color: var(--secondary);"></i>
-                    <p style="margin: 0; font-weight: 500;">Walkthrough: Swift Playgrounds Prototyping & User Flow</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <div class="container">
-            <div class="project-stats reveal">
-                <div class="stat-item">
-                    <h4>Role</h4>
-                    <p>Lead Developer</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Demo Venue</h4>
-                    <p>MBS Apple Store</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Team Size</h4>
-                    <p>4 Members</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Tech</h4>
-                    <p>Swift, Keynote, iPad</p>
-                </div>
-            </div>
-
-            <div class="reveal" style="margin-bottom: 4rem;">
-                <h2 class="section-title">Project Vision</h2>
-                <p style="font-size: 1.1rem; max-width: 900px;">MediaFly was designed as a response to social isolation.
-                    The project involved deep user research and rapid prototyping, culminating in a public presentation
-                    at the Apple Store Marina Bay Sands.</p>
-            </div>
-
-            <h2 class="section-title reveal">Key Contributions</h2>
-            <div class="feature-list" style="margin-bottom: 4rem;">
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="smartphone"></i> Swift Prototyping</h3>
-                    <p>Developed a functional prototype using Swift Playgrounds, implementing core messaging features
-                        and real-time interaction flows.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="layout"></i> UI/UX Design</h3>
-                    <p>Created high-fidelity mock-ups and user flow diagrams, conducting research to ensure features
-                        specifically addressed peer connection needs.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="presentation"></i> Public Speaking</h3>
-                    <p>Effectively communicated the project vision and social impact during a concept demo at the Apple
-                        Store to instructors and the public.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="users"></i> Team Leadership</h3>
-                    <p>Led a team of 4 developers, ensuring alignment between design goals and technical prototype
-                        limitations.</p>
-                </div>
-            </div>
-
-            <div class="reveal" style="margin-bottom: 6rem;">
-                <h2 class="section-title">Reflection & Learning</h2>
-                <ul style="max-width: 900px; font-size: 1.05rem; line-height: 1.7;">
-                    <li>Prototyping a messaging app showed how <strong style="color: var(--primary);">UI/UX decisions</strong> directly affect user
-                        engagement.</li>
-                    <li>Conducting basic user research helped prioritise features that supported <strong style="color: var(--primary);">meaningful
-                            interaction</strong>.</li>
-                    <li>Using Swift Playgrounds strengthened my confidence in <strong style="color: var(--primary);">rapid prototyping</strong> and
-                        iteration.</li>
-                    <li>Public presentation improved my ability to <strong style="color: var(--primary);">communicate technical ideas</strong> to
-                        diverse
-                        audiences.</li>
-                    <li>This project reinforced my interest in <strong style="color: var(--primary);">human-centric application design</strong>.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <footer class="socials-footer">
-        <div class="container">
-            <p class="copyright">&copy; 2026 Farhan. Project Case Study.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
 </body>
 
 </html>

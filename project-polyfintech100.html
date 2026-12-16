@@ -4,166 +4,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PRUNavigator | PolyFinTech100 API Hackathon</title>
+  <title>PRUNavigator — Case Study</title>
   <meta name="description"
-    content="PRUNavigator – an AI-powered insurance navigator built at the PolyFinTech100 API Hackathon. Led a 6-member team to deliver a full-stack React.js + SQLAlchemy insurance platform.">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <style>
-    .project-hero {
-      background: linear-gradient(180deg, rgba(124, 58, 237, 0.12) 0%, var(--bg) 100%);
-    }
-  </style>
+    content="PRUNavigator — an AI-powered insurance navigator built at the PolyFinTech100 API Hackathon. Led a 6-member team to a full-stack React + SQLAlchemy platform.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
-  <nav class="scrolled">
-    <div class="container nav-content">
-      <a href="index.html" class="logo">FARHAN<span style="color:var(--primary)">.</span></a>
-      <a href="index.html#projects" class="btn btn-outline" style="padding: 0.5rem 1rem;">Back to Projects</a>
-    </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-text"></span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain__panel"></div><div class="curtain__panel"></div><div class="curtain__panel"></div>
+    <div class="curtain__panel"></div><div class="curtain__panel"></div>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">FARHAN<b>.</b></a>
+    <ul class="nav__links">
+      <li><a href="index.html#work" class="roll"><span class="roll__inner" data-text="Work">Work</span></a></li>
+      <li><a href="index.html#contact" class="roll"><span class="roll__inner" data-text="Contact">Contact</span></a></li>
+    </ul>
+    <a href="index.html#work" class="nav__indicator">Work ↗</a>
   </nav>
 
-  <header class="project-hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <span class="section-tag reveal">PolyFinTech100 API Hackathon</span>
-        <h1 class="reveal" style="font-size: 3.5rem; margin-bottom: 1.5rem;">PRUNavigator</h1>
-        <p class="reveal" style="max-width: 600px; font-size: 1.25rem;">An AI-powered insurance navigator that delivers
-          real-time insights and personalised coverage scoring — built from concept to demo in Agile sprints at the
-          PolyFinTech100 API Hackathon.</p>
-      </div>
-      <div class="hero-image-container reveal">
-        <img src="static/PRU-Main.png" alt="PRUNavigator AI Insurance Platform illustration" class="hero-img">
-      </div>
+  <header class="case-hero wrap">
+    <a href="index.html#work" class="case-nav-back magnetic">← Back to Work</a>
+    <div class="case-hero__meta" style="margin-top:2rem;">
+      <span class="mono-label">PolyFinTech100 API Hackathon</span>
+      <span class="mono-label">Team of 6 · Fintech</span>
+    </div>
+    <h1 class="case-hero__title"><span class="line"><span>PRU</span></span><span class="line"><span>Navigator</span></span></h1>
+    <p class="case-hero__lede">An AI-powered insurance navigator that delivers real-time insights and personalised coverage scoring, built from concept to demo in Agile sprints at the PolyFinTech100 API Hackathon. I led a team of 6.</p>
+    <div class="case-hero__media">
+      <img src="static/PRU-Main.png" alt="PRUNavigator fintech dashboard">
     </div>
   </header>
 
-  <section class="carousel-container reveal">
-    <div class="container">
-      <h2 class="section-title">Interface &amp; Experience</h2>
-
-      <div class="carousel-viewport">
-        <div class="carousel-track" id="carouselTrack">
-          <div class="carousel-card">
-            <img src="static/PRU-one.png" alt="PRUNavigator Dashboard" class="carousel-img">
-          </div>
-          <div class="carousel-card">
-            <img src="static/PRU-two.png" alt="Coverage Scoring Engine" class="carousel-img">
-          </div>
-          <div class="carousel-card">
-            <img src="static/PRU-three.png" alt="Database Schema" class="carousel-img">
-          </div>
-        </div>
-
-        <button class="carousel-btn prev" onclick="scrollCarousel(-1)">
-          <i data-lucide="chevron-left"></i>
-        </button>
-        <button class="carousel-btn next" onclick="scrollCarousel(1)">
-          <i data-lucide="chevron-right"></i>
-        </button>
-      </div>
+  <div class="wrap">
+    <div class="case-stats">
+      <div class="case-stat"><h4>Role</h4><p>Team Lead</p></div>
+      <div class="case-stat"><h4>Timeline</h4><p>Jun–Jul 2026</p></div>
+      <div class="case-stat"><h4>Team</h4><p>6 Members</p></div>
+      <div class="case-stat"><h4>Stack</h4><p>React · Next · SQLAlchemy</p></div>
     </div>
-  </section>
-  <section class="reveal">
-    <div class="container">
-      <h2 class="section-title">App Interaction Demo</h2>
-      <div class="video-showcase">
-        <video controls poster="static/video-thumbnail.jpg">
-          <source src="static/PRU-vid.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <div class="video-caption">
-          <i data-lucide="play-circle" style="color: var(--secondary);"></i>
-          <p style="margin: 0; font-weight: 500;">Walkthrough of PRUNavigator</p>
-        </div>
-      </div>
+  </div>
+
+  <section class="case-block wrap">
+    <h2 class="case-block__title">The gallery</h2>
+    <div class="gallery">
+      <figure><img src="static/PRU-one.png" alt="Dashboard" loading="lazy"></figure>
+      <figure><img src="static/PRU-two.png" alt="Coverage scoring engine" loading="lazy"></figure>
+      <figure><img src="static/PRU-three.png" alt="Database schema" loading="lazy"></figure>
     </div>
   </section>
 
-  <section>
-    <div class="container">
-      <div class="project-stats reveal">
-        <div class="stat-item">
-          <h4>Role</h4>
-          <p>Team Lead</p>
-        </div>
-        <div class="stat-item">
-          <h4>Timeline</h4>
-          <p>June 2026 – July 2026</p>
-        </div>
-        <div class="stat-item">
-          <h4>Team Size</h4>
-          <p>6 Members</p>
-        </div>
-        <div class="stat-item">
-          <h4>Tech Stack</h4>
-          <p>React.js, Next.js, SQLAlchemy</p>
-        </div>
-      </div>
-
-      <div class="reveal" style="margin-bottom: 4rem;">
-        <h2 class="section-title">Project Overview</h2>
-        <p style="font-size: 1.1rem; max-width: 900px;">PRUNavigator is a full-stack AI insurance platform built for the
-          PolyFinTech100 API Hackathon. As Team Lead, I guided a 6-member team through Agile sprints — from ideation and
-          architecture to a polished demo — delivering a React.js dashboard that surfaces real-time insurance insights
-          and a personalised coverage scoring engine backed by a secure, relational database.</p>
-      </div>
-
-      <h2 class="section-title reveal">Key Contributions</h2>
-      <div class="feature-list" style="margin-bottom: 4rem;">
-        <div class="feature-card reveal">
-          <h3><i data-lucide="users"></i> Agile Team Leadership</h3>
-          <p>Led a 6-member cross-functional team through structured Agile sprints — managing backlog, sprint reviews,
-            and daily standups to keep delivery on track from concept to working demo.</p>
-        </div>
-        <div class="feature-card reveal">
-          <h3><i data-lucide="layout-dashboard"></i> AI-Driven Dashboard</h3>
-          <p>Architected and built a React.js dashboard that surfaces real-time insurance insights and a personalised
-            coverage score, giving users clear, actionable policy recommendations powered by AI logic.</p>
-        </div>
-        <div class="feature-card reveal">
-          <h3><i data-lucide="database"></i> Secure Backend &amp; Schema Design</h3>
-          <p>Implemented a secure SQLAlchemy schema with strict relational integrity to manage policy and customer data,
-            ensuring data consistency, query efficiency, and protection against injection vulnerabilities.</p>
-        </div>
-        <div class="feature-card reveal">
-          <h3><i data-lucide="cpu"></i> End-to-End Architecture</h3>
-          <p>Designed the full platform architecture — from REST API contracts between the React frontend and Python
-            backend to the database layer — ensuring each component integrated cleanly under hackathon pressure.</p>
-        </div>
-      </div>
-
-      <div class="reveal" style="margin-bottom: 6rem;">
-        <h2 class="section-title">Reflection &amp; Learning</h2>
-        <ul style="max-width: 900px; font-size: 1.05rem; line-height: 1.7;">
-          <li>Leading a 6-person team under hackathon time constraints reinforced the value of <strong
-              style="color: var(--primary);">early architectural decisions</strong> — a clear API contract between
-            frontend and backend saved significant rework mid-sprint.</li>
-          <li>Building the AI coverage scoring engine showed me how to translate raw policy data into <strong
-              style="color: var(--primary);">user-facing insights</strong> that are both accurate and immediately
-            understandable.</li>
-          <li>Designing the SQLAlchemy schema with strict relational integrity deepened my understanding of <strong
-              style="color: var(--primary);">data modelling trade-offs</strong> between flexibility and consistency in a
-            financial domain.</li>
-          <li>Managing Agile sprints in a real competitive environment taught me to balance <strong
-              style="color: var(--primary);">technical ambition with delivery discipline</strong> — scope decisions
-            matter as much as code quality.</li>
-          <li>With more time, I would expand the AI layer with <strong style="color: var(--primary);">real-time API
-              feeds from insurers</strong> and add a recommendation explainability module so users understand why they
-            receive a particular score.</li>
-        </ul>
-      </div>
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Demo</p>
+    <h2 class="case-block__title">Walkthrough</h2>
+    <div class="case-video">
+      <video controls poster="static/video-thumbnail.jpg"><source src="static/PRU-vid.mp4" type="video/mp4"></video>
+      <div class="case-video__cap">Walkthrough of PRUNavigator</div>
     </div>
   </section>
 
-  <footer class="socials-footer">
-    <div class="container">
-      <p class="copyright">&copy; 2026 Farhan. Project Case Study.</p>
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Overview</p>
+    <h2 class="case-block__title">Project overview</h2>
+    <p>PRUNavigator is a full-stack AI insurance platform built for the PolyFinTech100 API Hackathon. As team lead, I guided 6 people through Agile sprints — from ideation and architecture to a polished demo — delivering a React dashboard with real-time insurance insights and a personalised coverage score on a secure relational backend.</p>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Contributions</p>
+    <h2 class="case-block__title">Key contributions</h2>
+    <div class="case-features">
+      <div class="case-feature"><h3><span class="n">01</span> Agile leadership</h3><p>Led a 6-member cross-functional team through structured sprints: backlog, reviews, standups, kept delivery on track from concept to demo.</p></div>
+      <div class="case-feature"><h3><span class="n">02</span> AI dashboard</h3><p>Built a React dashboard surfacing real-time insurance insights and a personalised coverage score with clear, actionable recommendations.</p></div>
+      <div class="case-feature"><h3><span class="n">03</span> Secure backend</h3><p>Implemented a SQLAlchemy schema with strict relational integrity for policy and customer data: consistent, efficient, and injection-safe.</p></div>
+      <div class="case-feature"><h3><span class="n">04</span> End-to-end architecture</h3><p>Designed the full architecture, from REST contracts between React and the Python backend to the database layer, so every piece integrated cleanly under pressure.</p></div>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Reflection</p>
+    <h2 class="case-block__title">What I learned</h2>
+    <ul class="case-reflect">
+      <li><strong>Early decisions pay off.</strong> A clear API contract between frontend and backend saved serious rework mid-sprint.</li>
+      <li><strong>Data into insight.</strong> The coverage-scoring engine taught me to turn raw policy data into insights that are accurate and understandable.</li>
+      <li><strong>Modelling trade-offs.</strong> Designing the schema with strict integrity deepened my grasp of flexibility-vs-consistency in a financial domain.</li>
+      <li><strong>Ambition vs discipline.</strong> Agile in a live competition taught me scope decisions matter as much as code quality.</li>
+      <li><strong>Next.</strong> Real-time API feeds from insurers and a score-explainability module so users see why they got a result.</li>
+    </ul>
+  </section>
+
+  <footer class="footer section" id="contact" data-section>
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <p class="mono-label">Contact</p>
+          <div class="footer__status" style="margin-top:1rem;"><span class="pulse-dot"></span> Available for internships</div>
+        </div>
+        <div class="footer__clock">SGT --:--:--</div>
+      </div>
+      <a class="footer__email magnetic" href="mailto:muhd.farhan01408@gmail.com" data-email="muhd.farhan01408@gmail.com" data-cursor="view">
+        <span class="copied">Copied</span>muhd.farhan01408@gmail.com
+      </a>
+      <div class="footer__bottom">
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/in/muhammad-farhan-b3b649332/" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="LinkedIn">LinkedIn</span></a>
+          <a href="https://github.com/farhan0148" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="GitHub">GitHub</span></a>
+          <a href="Farhan_Resume.pdf" download class="roll"><span class="roll__inner" data-text="CV">CV</span></a>
+        </div>
+        <p class="footer__copy">© 2026 Farhan — Case Study · PRUNavigator</p>
+      </div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
 </body>
 
 </html>

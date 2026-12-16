@@ -2,171 +2,132 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Intergenerational Bridge | Project Detail</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        .project-hero {
-            background: linear-gradient(180deg, rgba(124, 58, 237, 0.12) 0%, var(--bg) 100%);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InterGen — Case Study</title>
+  <meta name="description"
+    content="InterGen — a full-stack Flask platform connecting youth and seniors in Singapore. Led a team of 5 as group leader.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
-    <nav class="scrolled">
-        <div class="container nav-content">
-            <a href="index.html" class="logo">FARHAN<span style="color:var(--primary)">.</span></a>
-            <a href="index.html#projects" class="btn btn-outline" style="padding: 0.5rem 1rem;">Back to Projects</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-text"></span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain__panel"></div><div class="curtain__panel"></div><div class="curtain__panel"></div>
+    <div class="curtain__panel"></div><div class="curtain__panel"></div>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">FARHAN<b>.</b></a>
+    <ul class="nav__links">
+      <li><a href="index.html#work" class="roll"><span class="roll__inner" data-text="Work">Work</span></a></li>
+      <li><a href="index.html#contact" class="roll"><span class="roll__inner" data-text="Contact">Contact</span></a></li>
+    </ul>
+    <a href="index.html#work" class="nav__indicator">Work ↗</a>
+  </nav>
+
+  <header class="case-hero wrap">
+    <a href="index.html#work" class="case-nav-back magnetic">← Back to Work</a>
+    <div class="case-hero__meta" style="margin-top:2rem;">
+      <span class="mono-label">Full-Stack Lead · Python / Flask</span>
+      <span class="mono-label">Team of 5</span>
+    </div>
+    <h1 class="case-hero__title"><span class="line"><span>Inter</span></span><span class="line"><span>Gen</span></span></h1>
+    <p class="case-hero__lede">A full-stack platform that connects youth and seniors in Singapore through safe, accessible interactions. As group leader I ran sprint planning and architecture while leading backend development.</p>
+    <div class="case-hero__media">
+      <img src="static/intergenmockup.png" alt="InterGen platform mockup">
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="case-stats">
+      <div class="case-stat"><h4>Role</h4><p>Group Leader</p></div>
+      <div class="case-stat"><h4>Timeline</h4><p>Oct 2025–Feb 2026</p></div>
+      <div class="case-stat"><h4>Team</h4><p>5 Members</p></div>
+      <div class="case-stat"><h4>Stack</h4><p>Python · Flask · SQLite</p></div>
+    </div>
+  </div>
+
+  <section class="case-block wrap">
+    <h2 class="case-block__title">The gallery</h2>
+    <div class="gallery">
+      <figure><img src="static/loginpage.png" alt="Login screen" loading="lazy"></figure>
+      <figure><img src="static/dashboard.png" alt="User dashboard" loading="lazy"></figure>
+      <figure><img src="static/database.png" alt="Database schema" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Demo</p>
+    <h2 class="case-block__title">Walkthrough</h2>
+    <div class="case-video">
+      <video controls poster="static/video-thumbnail.jpg"><source src="static/intergenvid.mp4" type="video/mp4"></video>
+      <div class="case-video__cap">User matching and backend logic</div>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Overview</p>
+    <h2 class="case-block__title">Project overview</h2>
+    <p>Built at Nanyang Polytechnic, InterGen lets generations interact safely. As group leader I managed sprint planning and architecture decisions while leading the backend.</p>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Contributions</p>
+    <h2 class="case-block__title">Key contributions</h2>
+    <div class="case-features">
+      <div class="case-feature"><h3><span class="n">01</span> Profile management</h3><p>Full CRUD with a user-friendly interface for senior and youth users: accessible layouts, intuitive navigation, clear forms.</p></div>
+      <div class="case-feature"><h3><span class="n">02</span> Friends system</h3><p>Friend-request workflows with privacy controls and an approval interface that keeps connecting safe and simple.</p></div>
+      <div class="case-feature"><h3><span class="n">03</span> OOP architecture</h3><p>Object-oriented Python classes for maintainable logic and consistent front-end behaviour.</p></div>
+      <div class="case-feature"><h3><span class="n">04</span> Database design</h3><p>A normalised SQLite schema for fast, reliable retrieval of profile and friendship data.</p></div>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Reflection</p>
+    <h2 class="case-block__title">What I learned</h2>
+    <ul class="case-reflect">
+      <li><strong>Plan the architecture early.</strong> Integrating team-built modules showed how much early planning and clear coordination matter across routes and databases.</li>
+      <li><strong>Human-centric UI.</strong> Designing for both youths and seniors sharpened my sense of accessible design.</li>
+      <li><strong>Backend depth.</strong> Full CRUD deepened my validation and error-handling skills.</li>
+      <li><strong>Leading a team.</strong> As group leader I balanced technical execution with communication, integration, and deadlines.</li>
+      <li><strong>Next.</strong> Performance optimisation and structured user testing to refine the platform.</li>
+    </ul>
+  </section>
+
+  <footer class="footer section" id="contact" data-section>
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <p class="mono-label">Contact</p>
+          <div class="footer__status" style="margin-top:1rem;"><span class="pulse-dot"></span> Available for internships</div>
         </div>
-    </nav>
-
-    <header class="project-hero">
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <span class="section-tag reveal">Full-Stack Web Development</span>
-                <h1 class="reveal" style="font-size: 3.5rem; margin-bottom: 1.5rem;">InterGen</h1>
-                <p class="reveal" style="max-width: 600px; font-size: 1.25rem;">Addressing the generational gap between
-                    youths and seniors in Singapore through a secure, accessible web platform.</p>
-            </div>
-            <div class="hero-image-container reveal">
-                <img src="static/intergenmockup.png" alt="InterGen Mockup" class="hero-img">
-            </div>
+        <div class="footer__clock">SGT --:--:--</div>
+      </div>
+      <a class="footer__email magnetic" href="mailto:muhd.farhan01408@gmail.com" data-email="muhd.farhan01408@gmail.com" data-cursor="view">
+        <span class="copied">Copied</span>muhd.farhan01408@gmail.com
+      </a>
+      <div class="footer__bottom">
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/in/muhammad-farhan-b3b649332/" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="LinkedIn">LinkedIn</span></a>
+          <a href="https://github.com/farhan0148" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="GitHub">GitHub</span></a>
+          <a href="Farhan_Resume.pdf" download class="roll"><span class="roll__inner" data-text="CV">CV</span></a>
         </div>
-    </header>
+        <p class="footer__copy">© 2026 Farhan — Case Study · InterGen</p>
+      </div>
+    </div>
+  </footer>
 
-    <section class="carousel-container reveal">
-        <div class="container">
-            <h2 class="section-title">Interface & Experience</h2>
-
-            <div class="carousel-viewport">
-                <div class="carousel-track" id="carouselTrack">
-                    <div class="carousel-card">
-                        <img src="static/loginpage.png" alt="Login Screen" class="carousel-img">
-
-                    </div>
-
-                    <div class="carousel-card">
-                        <img src="static/dashboard.png" alt="User Dashboard" class="carousel-img">
-
-                    </div>
-
-                    <div class="carousel-card">
-                        <img src="static/database.png" alt="Database Schema" class="carousel-img">
-                    </div>
-                </div>
-
-                <button class="carousel-btn prev" onclick="scrollCarousel(-1)">
-                    <i data-lucide="chevron-left"></i>
-                </button>
-                <button class="carousel-btn next" onclick="scrollCarousel(1)">
-                    <i data-lucide="chevron-right"></i>
-                </button>
-            </div>
-
-            <div class="video-showcase reveal" style="margin-top: 4rem;">
-                <h3 style="margin-bottom: 1.5rem; text-align: center;">Walkthrough Video</h3>
-                <div class="video-wrapper">
-                    <video controls poster="video-thumbnail.jpg">
-                        <source src="static/intergenvid.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
-                <div class="video-caption">
-                    <i data-lucide="play-circle"></i>
-                    <p style="margin: 0; font-weight: 500;">Demonstrating User Matching & Backend Logic</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <div class="container">
-            <div class="project-stats reveal">
-                <div class="stat-item">
-                    <h4>Role</h4>
-                    <p>Group Leader</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Timeline</h4>
-                    <p>Oct 2025 - Feb 2026</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Team Size</h4>
-                    <p>4 Members</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Tech Stack</h4>
-                    <p>Python, Flask, SQLite</p>
-                </div>
-            </div>
-
-            <div class="reveal" style="margin-bottom: 4rem;">
-                <h2 class="section-title">Project Overview</h2>
-                <p style="font-size: 1.1rem; max-width: 900px;">Developed at Nanyang Polytechnic, this full-stack
-                    application enables safe interactions between generations. As Group Leader, I managed sprint
-                    planning and architectural decisions while leading the backend development.</p>
-            </div>
-
-            <h2 class="section-title reveal">Key Contributions</h2>
-            <div class="feature-list" style="margin-bottom: 4rem;">
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="user-plus"></i> Profile Management</h3>
-                    <p>Implemented full CRUD operations while designing a user-friendly interface for senior and youth
-                        users. Focused on accessible layouts, intuitive navigation, and clear forms to enhance the
-                        overall experience.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="users"></i> Friends System</h3>
-                    <p>Developed interactive friend request workflows with privacy controls. Designed the approval and
-                        connection interface to make connecting safe and straightforward for users.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="box"></i> OOP Architecture</h3>
-                    <p>Applied Object-Oriented Programming principles to create maintainable Python classes that support
-                        smooth user interactions and consistent frontend behavior.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="database"></i> DB Design</h3>
-                    <p>Designed a normalized SQLite schema to ensure fast and reliable data retrieval for profile and
-                        friend management, supporting seamless user interactions on the frontend.</p>
-                </div>
-            </div>
-
-            <div class="reveal" style="margin-bottom: 6rem;">
-                <h2 class="section-title">Reflection & Learning</h2>
-                <ul style="max-width: 900px; font-size: 1.05rem; line-height: 1.7;">
-                    <li>Integrating multiple team-developed modules highlighted the importance of <strong
-                            style="color: var(--primary);">early
-                            architectural planning</strong> and clear coordination across routes and databases.</li>
-                    <li>Designing profile management for both youths and seniors strengthened my understanding of
-                        <strong style="color: var(--primary);">human-centric and accessible UI design</strong>.
-                    </li>
-                    <li>Implementing full <strong style="color: var(--primary);">CRUD operations</strong> deepened my
-                        backend development skills,
-                        particularly in validation and error handling.</li>
-                    <li>As Group Leader, I learned to balance <strong style="color: var(--primary);">technical
-                            execution</strong> with team
-                        communication,
-                        integration, and deadline management.</li>
-                    <li>With more time, I would focus on <strong style="color: var(--primary);">performance
-                            optimisation</strong> and structured user
-                        testing to further refine the platform.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-
-
-    <footer class="socials-footer">
-        <div class="container">
-            <p class="copyright">&copy; 2026 Farhan. Project Case Study.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
 </body>
 
 </html>

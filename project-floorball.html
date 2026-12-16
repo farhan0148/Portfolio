@@ -2,171 +2,123 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NYP Floorball | Project Detail</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        .project-hero {
-            background: linear-gradient(180deg, rgba(59, 130, 246, 0.12) 0%, var(--bg) 100%);
-        }
-
-        .stat-item h4 {
-            color: #3b82f6;
-        }
-
-        .feature-card i {
-            color: #3b82f6;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NYP Floorball — Case Study</title>
+  <meta name="description"
+    content="A recruitment-focused website for the NYP Floorball CCA with rosters, highlights, and trial info, built mobile-first.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
-    <nav class="scrolled">
-        <div class="container nav-content">
-            <a href="index.html" class="logo">FARHAN<span style="color:var(--primary)">.</span></a>
-            <a href="index.html#projects" class="btn btn-outline" style="padding: 0.5rem 1rem;">Back to Projects</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-text"></span></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="curtain" aria-hidden="true">
+    <div class="curtain__panel"></div><div class="curtain__panel"></div><div class="curtain__panel"></div>
+    <div class="curtain__panel"></div><div class="curtain__panel"></div>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">FARHAN<b>.</b></a>
+    <ul class="nav__links">
+      <li><a href="index.html#work" class="roll"><span class="roll__inner" data-text="Work">Work</span></a></li>
+      <li><a href="index.html#contact" class="roll"><span class="roll__inner" data-text="Contact">Contact</span></a></li>
+    </ul>
+    <a href="index.html#work" class="nav__indicator">Work ↗</a>
+  </nav>
+
+  <header class="case-hero wrap">
+    <a href="index.html#work" class="case-nav-back magnetic">← Back to Work</a>
+    <div class="case-hero__meta" style="margin-top:2rem;">
+      <span class="mono-label">NYP Project · UX Design</span>
+      <span class="mono-label">Sports community</span>
+    </div>
+    <h1 class="case-hero__title"><span class="line"><span>NYP</span></span><span class="line"><span>Floorball</span></span></h1>
+    <p class="case-hero__lede">A recruitment site for the Nanyang Polytechnic Floorball CCA, built to drive student enrolment: rosters, match highlights, player stats, and trial info in a fast, mobile-first interface.</p>
+    <div class="case-hero__media">
+      <img src="static/SingaporeWON.jpg" alt="NYP Floorball website">
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="case-stats">
+      <div class="case-stat"><h4>Role</h4><p>Web Developer</p></div>
+      <div class="case-stat"><h4>Tech</h4><p>HTML · CSS · JS</p></div>
+      <div class="case-stat"><h4>Focus</h4><p>UI Efficiency</p></div>
+      <div class="case-stat"><h4>Timeline</h4><p>Semester Project</p></div>
+    </div>
+  </div>
+
+  <section class="case-block wrap">
+    <h2 class="case-block__title">The gallery</h2>
+    <div class="gallery">
+      <figure><img src="static/floorball1.png" alt="Home screen" loading="lazy"></figure>
+      <figure><img src="static/floorball2.png" alt="Team roster" loading="lazy"></figure>
+      <figure><img src="static/floorball3.png" alt="Match highlights" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Brief</p>
+    <h2 class="case-block__title">The solution</h2>
+    <p>An NYP assignment to design a digital gateway for the Floorball CCA and boost recruitment. I built a community hub showing the team's competitive spirit, training culture, and achievements, serving as the first touchpoint for prospective members exploring stats and trial info on a high-performance, mobile-first interface.</p>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Contributions</p>
+    <h2 class="case-block__title">Key contributions</h2>
+    <div class="case-features">
+      <div class="case-feature"><h3><span class="n">01</span> Strategic UX</h3><p>An interface tuned to NYP students, balancing high-energy visuals with clear CCA sign-up calls to action.</p></div>
+      <div class="case-feature"><h3><span class="n">02</span> CCA identity</h3><p>A roster system highlighting current players and building a sense of team identity for prospective members.</p></div>
+      <div class="case-feature"><h3><span class="n">03</span> Mobile-first</h3><p>A seamless mobile experience, since students access CCA info on the go.</p></div>
+      <div class="case-feature"><h3><span class="n">04</span> Engagement loops</h3><p>News feeds and social components that show a thriving community and make the CCA approachable.</p></div>
+    </div>
+  </section>
+
+  <section class="case-block wrap">
+    <p class="mono-label case-block__kicker">Reflection</p>
+    <h2 class="case-block__title">What I learned</h2>
+    <ul class="case-reflect">
+      <li><strong>Design to goals.</strong> A recruitment site taught me to align design choices with an organisational goal — more CCA members.</li>
+      <li><strong>Professional polish.</strong> Bootstrap let me build a landing page that meets NYP academic standards.</li>
+      <li><strong>Translating energy.</strong> I learned to turn the energy of a physical sport into a digital experience through layout and imagery.</li>
+      <li><strong>Information architecture.</strong> User testing showed how students navigate, helping me refine the structure for trial schedules.</li>
+      <li><strong>Developer and storyteller.</strong> The project strengthened my ability to do both for the NYP community.</li>
+    </ul>
+  </section>
+
+  <footer class="footer section" id="contact" data-section>
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <p class="mono-label">Contact</p>
+          <div class="footer__status" style="margin-top:1rem;"><span class="pulse-dot"></span> Available for internships</div>
         </div>
-    </nav>
-
-    <header class="project-hero">
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <span class="section-tag reveal">NYP Academic Project / UX Design</span>
-                <h1 class="reveal" style="font-size: 3.5rem; margin-bottom: 1.5rem;">NYP Floorball Website</h1>
-                <p class="reveal">A specialized recruitment platform designed to showcase the Nanyang Polytechnic
-                    Floorball CCA and drive student enrollment.
-                </p>
-            </div>
-            <div class="hero-img-placeholder">
-                <div class="media-placeholder">
-                    <img src="static/SingaporeWON.jpg" alt="Floorball Hero Image">
-                </div>
-            </div>
+        <div class="footer__clock">SGT --:--:--</div>
+      </div>
+      <a class="footer__email magnetic" href="mailto:muhd.farhan01408@gmail.com" data-email="muhd.farhan01408@gmail.com" data-cursor="view">
+        <span class="copied">Copied</span>muhd.farhan01408@gmail.com
+      </a>
+      <div class="footer__bottom">
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/in/muhammad-farhan-b3b649332/" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="LinkedIn">LinkedIn</span></a>
+          <a href="https://github.com/farhan0148" target="_blank" rel="noopener" class="roll"><span class="roll__inner" data-text="GitHub">GitHub</span></a>
+          <a href="Farhan_Resume.pdf" download class="roll"><span class="roll__inner" data-text="CV">CV</span></a>
         </div>
-    </header>
+        <p class="footer__copy">© 2026 Farhan — Case Study · NYP Floorball</p>
+      </div>
+    </div>
+  </footer>
 
-    <section class="carousel-container reveal">
-        <div class="container">
-            <h2 class="section-title">Interface & Experience</h2>
-
-            <div class="carousel-viewport">
-                <div class="carousel-track" id="carouselTrack">
-                    <div class="carousel-card">
-                        <img src="static/floorball1.png" alt="Login Screen" class="carousel-img">
-
-                    </div>
-
-                    <div class="carousel-card">
-                        <img src="static/floorball2.png" alt="User Dashboard" class="carousel-img">
-
-                    </div>
-
-                    <div class="carousel-card">
-                        <img src="static/floorball3.png" alt="User Dashboard" class="carousel-img">
-
-                    </div>
-
-
-                </div>
-
-                <button class="carousel-btn prev" onclick="scrollCarousel(-1)">
-                    <i data-lucide="chevron-left"></i>
-                </button>
-                <button class="carousel-btn next" onclick="scrollCarousel(1)">
-                    <i data-lucide="chevron-right"></i>
-                </button>
-            </div>
-
-
-        </div>
-    </section>
-
-    <section>
-        <div class="container">
-            <div class="project-stats reveal">
-                <div class="stat-item">
-                    <h4>Role</h4>
-                    <p>Web Developer</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Tech</h4>
-                    <p>HTML, CSS, JS</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Focus</h4>
-                    <p>UI Efficiency</p>
-                </div>
-                <div class="stat-item">
-                    <h4>Timeline</h4>
-                    <p>Semester Project</p>
-                </div>
-            </div>
-
-            <div class="reveal" style="margin-bottom: 4rem;">
-                <h2 class="section-title">The Solution</h2>
-                <p style="font-size: 1.1rem; max-width: 900px;">Commissioned as a Nanyang Polytechnic assignment, the
-                    goal was to design a compelling digital gateway for the NYP Floorball CCA.
-                    Tasked with boosting student recruitment, I created a vibrant community hub that showcases the
-                    team's competitive spirit,
-                    training culture, and achievements. The website serves as the primary touchpoint for prospective
-                    members to explore player stats
-                    and trial information through a high-performance, mobile-first interface.</p>
-            </div>
-
-            <h2 class="section-title reveal">Key Contributions</h2>
-            <div class="feature-list" style="margin-bottom: 4rem;">
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="monitor"></i> Strategic UX</h3>
-                    <p>Designed an engaging interface tailored to NYP students, balancing high-energy visuals with clear
-                        calls-to-action for CCA sign-ups.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="layout"></i> CCA Identity System</h3>
-                    <p>Developed an organized roster system to highlight current players, fostering a sense of team
-                        identity for prospective members.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="zap"></i> Student-Centric Mobile Design</h3>
-                    <p>Prioritized a seamless mobile experience, acknowledging that the target student demographic
-                        accesses CCA info primarily on the go.</p>
-                </div>
-                <div class="feature-card reveal">
-                    <h3><i data-lucide="link"></i> Engagement Loops</h3>
-                    <p>Integrated news feeds and social components to showcase a thriving community, making the CCA more
-                        approachable to newcomers.</p>
-                </div>
-            </div>
-
-            <div class="reveal" style="margin-bottom: 6rem;">
-                <h2 class="section-title">Reflection & Learning</h2>
-                <ul style="max-width: 900px; font-size: 1.05rem; line-height: 1.7;">
-                    <li>Building a recruitment-focused site taught me how to align <strong style="color: var(--primary);">design choices with
-                            organizational goals</strong> (increasing CCA membership).</li>
-                    <li>Using Bootstrap allowed me to create a <strong style="color: var(--primary);">professional-grade landing page</strong> that
-                        meets
-                        NYP academic standards.</li>
-                    <li>I learned to translate the "energy" of a physical sport into a <strong style="color: var(--primary);">digital
-                            experience</strong>
-                        through strategic layout and imagery.</li>
-                    <li>User testing revealed how students navigate for info, helping me refine the <strong style="color: var(--primary);">Information
-                            Architecture</strong> for trial schedules.</li>
-                    <li>This project strengthened my ability to act as both a <strong style="color: var(--primary);">developer and a digital
-                            storyteller</strong> for the NYP community.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-
-    <footer class="socials-footer">
-        <div class="container">
-            <p class="copyright">&copy; 2026 Farhan. Project Case Study.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
 </body>
 
 </html>
